@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"mcp-mysql-server\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/mcp-mysql-server\"],\"values\":{}}}}"
+}
